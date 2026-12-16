@@ -1,0 +1,36 @@
+:root {
+  /* Piel y pan de oro */
+  --piel: #101c2a;        /* fondo: azul tinta, como un lomo de piel */
+  --piel-2: #172638;      /* superficies */
+  --piel-3: #213449;      /* bordes y hover */
+  --oro: #d6b46c;         /* dorado sobre fondo oscuro */
+  --oro-suave: rgba(214, 180, 108, 0.28);
+  --marfil: #f2ead8;      /* texto principal sobre oscuro */
+  --niebla: #a9b4c2;      /* texto secundario sobre oscuro (contraste AA) */
+  /* La ficha del libro es una página clara */
+  --pagina: #f7f1e3;
+  --tinta: #1c1a17;
+  --tinta-2: #5d564b;
+  --oro-tinta: #7f5f1c;   /* dorado legible sobre la página */
+  --serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --sans: "Hanken Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --suave: cubic-bezier(0.22, 1, 0.36, 1);
+  --radio: 14px;
+}
+* { box-sizing: border-box; }
+html { background: var(--piel); }
+body {
+  margin: 0; min-height: 100vh; color: var(--marfil); font-family: var(--sans); font-size: 1rem; line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  background:
+    radial-gradient(1200px 600px at 85% -10%, rgba(214, 180, 108, 0.10), transparent 60%),
+    radial-gradient(900px 500px at -10% 30%, rgba(60, 100, 150, 0.14), transparent 60%),
+    var(--piel);
+}
+button, select, input { font-family: inherit; }
+::selection { background: var(--oro); color: var(--piel); }
+:focus-visible { outline: 2px solid var(--oro); outline-offset: 3px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

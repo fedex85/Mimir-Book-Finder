@@ -1,0 +1,10 @@
+# Versiones probadas con este proyecto / Versions tested with this project
+fastapi==0.166.0
+uvicorn[standard]==0.56.0
+groq==1.7.0
+python-dotenv==1.2.4
+pydantic==2.14.4
+httpx==0.29.0
+
+# Pruebas / Tests
+pytest==9.2.0
